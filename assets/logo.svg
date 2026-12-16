@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 133 Resumos Poderosos">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f5b83d"/><stop offset="1" stop-color="#e07f2e"/></linearGradient></defs>
+<rect width="256" height="256" rx="56" fill="#14171d"/>
+<rect x="34" y="44" width="86" height="168" rx="16" fill="#262b34" stroke="#46505e" stroke-width="3"/>
+<g fill="#7c8594"><rect x="50" y="66" width="54" height="9" rx="4"/><rect x="50" y="88" width="54" height="9" rx="4"/>
+<rect x="50" y="110" width="40" height="9" rx="4"/><rect x="50" y="132" width="54" height="9" rx="4"/>
+<rect x="50" y="154" width="46" height="9" rx="4"/><rect x="50" y="176" width="54" height="9" rx="4"/></g>
+<path d="M128 128h34m0 0-12-12m12 12-12 12" stroke="url(#g)" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="170" y="74" width="58" height="108" rx="16" fill="#2e2410" stroke="#f5b83d" stroke-width="3"/>
+<g fill="#f5b83d"><rect x="184" y="96" width="30" height="9" rx="4"/><rect x="184" y="118" width="30" height="9" rx="4"/>
+<rect x="184" y="140" width="22" height="9" rx="4"/></g>
+</svg>
